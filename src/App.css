@@ -1,0 +1,186 @@
+.app {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+  color: #3b2415;
+  text-align: left;
+}
+
+.panel {
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+  background: #fff7ed;
+}
+
+.panel h2 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: #7c2d12;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #fdba74;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fffbeb;
+  color: #3b2415;
+}
+
+button {
+  align-self: flex-start;
+  border: 1px solid #ea580c;
+  border-radius: 8px;
+  background: #f97316;
+  color: #ffffff;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.importar {
+  border: 1px dashed #f97316;
+  border-radius: 8px;
+  padding: 9px 12px;
+  cursor: pointer;
+  color: #9a3412;
+  background: #fff7ed;
+}
+
+.importar input {
+  display: none;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lista li {
+  border: 1px solid #fdba74;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fffaf3;
+}
+
+.lista li > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.lista p {
+  margin: 8px 0;
+}
+
+.lista small {
+  color: #9a3412;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.vacio {
+  margin: 0;
+  color: #9a3412;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.cards article {
+  border: 1px solid #fdba74;
+  border-radius: 10px;
+  background: #fffaf3;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cards strong {
+  font-size: 1.2rem;
+}
+
+.cards span {
+  color: #9a3412;
+  font-size: 0.9rem;
+}
+
+.topbar {
+  margin-bottom: 14px;
+}
+
+.topbar h1 {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #c2410c;
+}
+
+.topbar nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-link {
+  border: 1px solid #fdba74;
+  border-radius: 999px;
+  color: #9a3412;
+  text-decoration: none;
+  padding: 8px 12px;
+  background: #fff7ed;
+}
+
+.nav-link.active {
+  border-color: #ea580c;
+  color: #ffffff;
+  background: #f97316;
+}
+
+.weather-list {
+  margin: 0;
+  padding-left: 18px;
+}
